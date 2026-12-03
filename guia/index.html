@@ -1,39 +1,40 @@
 <!DOCTYPE html>
 <!--
-  Guia (PT) do rtexd e do mapa dos sistemas de vídeo do INEMA. Versões: en/ e es/. Números: seção #prova (contagens de 30/11/2026).
+  Guia (PT) do rtexd e do mapa dos sistemas de vídeo do ARCKHÉ AI. Versões: en/ e es/. Números: seção #prova (contagens de 30/11/2026).
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mapa dos vídeos INEMA — rtexd: oito sistemas, um pedido para cada</title>
-<meta name="description" content="Grátis no INEMA: o que cada um dos oito sistemas de vídeo faz, as etapas de cada um e as quatro conferências antes de publicar. Começa pelo rtexd, que escreve a fala no jeito do Nei.">
-<meta property="og:title" content="Mapa dos vídeos INEMA — rtexd">
-<meta property="og:description" content="Tem uma ideia de vídeo? Cada ideia, um sistema. O mapa diz qual usar. Grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/rtexd/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/rtexd/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/rtexd/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/rtexd/guia/es/">
+<title>Mapa dos vídeos ARCKHÉ AI — rtexd: oito sistemas, um pedido para cada</title>
+<meta name="description" content="Grátis no ARCKHÉ AI: o que cada um dos oito sistemas de vídeo faz, as etapas de cada um e as quatro conferências antes de publicar. Começa pelo rtexd, que escreve a fala no jeito do Nei.">
+<meta property="og:title" content="Mapa dos vídeos ARCKHÉ AI — rtexd">
+<meta property="og:description" content="Tem uma ideia de vídeo? Cada ideia, um sistema. O mapa diz qual usar. Grátis no https://linnoff88-dev.github.io/arckhe-rtexd, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-rtexd/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-rtexd/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-rtexd/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-rtexd/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -43,7 +44,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -55,7 +56,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -64,11 +65,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -170,7 +171,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -207,7 +208,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -291,12 +292,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -368,9 +369,9 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-rtexd" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-rtexd" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#jeitos">Os 8 sistemas</a><a href="#passos">8 fases</a><a href="#revisoes">Revisões</a><a href="#bots">Bots</a><a href="#importantes">Qual usar</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a>
@@ -386,12 +387,12 @@
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top">
     <h1>
-      <span class="marcao"><span class="vigia">Mapa</span> <span class="esp">dos vídeos INEMA</span></span><span class="vh">: </span>
+      <span class="marcao"><span class="vigia">Mapa</span> <span class="esp">dos vídeos ARCKHÉ AI</span></span><span class="vh">: </span>
       <span class="manchete"><span class="l">Tem uma ideia de vídeo?</span> <span class="l">Cada ideia, um sistema.</span> <span class="l"><em>O mapa diz qual usar.</em></span></span>
     </h1>
-    <p class="lead">Você tem uma ideia e não sabe se ela vira um vídeo curto, um vídeo que explica ou um canal que posta sozinho. Escolher errado custa horas. O mapa mostra os 8 sistemas de vídeo do INEMA, o clube grátis de IA do Nei Maldaner. Começa pelo rtexd, o primeiro sistema do mapa, que escreve uma fala que qualquer pessoa entende de primeira.</p>
+    <p class="lead">Você tem uma ideia e não sabe se ela vira um vídeo curto, um vídeo que explica ou um canal que posta sozinho. Escolher errado custa horas. O mapa mostra os 8 sistemas de vídeo do ARCKHÉ AI, o clube grátis de IA do Nei Maldaner. Começa pelo rtexd, o primeiro sistema do mapa, que escreve uma fala que qualquer pessoa entende de primeira.</p>
   </div>
-  <figure class="f2"><img src="assets/banner.jpg" alt="Mapa dos vídeos INEMA: oito sistemas, um pedido para cada" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../capa/capa.png" alt="Mapa dos vídeos ARCKHÉ AI: oito sistemas, um pedido para cada" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copiar o pedido e começar
@@ -400,7 +401,7 @@
     </div>
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e aberto. Você não precisa programar: cola um pedido na sua IA.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Os 8 sistemas que o INEMA usa na produção de verdade, com as etapas de cada um.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Os 8 sistemas que o ARCKHÉ AI usa na produção de verdade, com as etapas de cada um.</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Medido: 172 revisões de 125 reels do r7ex em 30 dias; 23 voltaram para correção.</span></li>
     </ul>
   </div>
@@ -412,14 +413,14 @@
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">Em uma frase</p>
-  <p class="frase"><strong>Você quer transformar uma ideia em vídeo sem errar o formato nem publicar algo que ninguém conferiu.</strong> Este mapa mostra os oito sistemas de vídeo do INEMA, o que entra e o que sai de cada um, e as conferências que cada vídeo atravessa:</p>
+  <p class="frase"><strong>Você quer transformar uma ideia em vídeo sem errar o formato nem publicar algo que ninguém conferiu.</strong> Este mapa mostra os oito sistemas de vídeo do ARCKHÉ AI, o que entra e o que sai de cada um, e as conferências que cada vídeo atravessa:</p>
   <ul class="tres-j">
     <li><b>o rtexd</b>: escreve só a fala, do jeito que o Nei explica (o que é novo, qual é o problema, o que fazer);</li>
     <li><b>os reels</b> (vídeos curtos em pé): r7ex, rtex e rtexjp, cada um com o seu molde, ou seja, a sua estrutura fixa;</li>
     <li><b>os explicativos</b>: explicavideos e refazvideo;</li>
     <li><b>os automáticos</b>: radar-viral e eventosextremos, que rodam sozinhos todo dia.</li>
   </ul>
-  <p class="mut">Nei Maldaner é o criador do INEMA e a voz dos vídeos. O avatar é a versão dele em vídeo, feita no HeyGen (um gerador de vídeo com rosto e voz). Seis dos oito usam. Você pode trocar pelo seu rosto e pela sua voz.</p>
+  <p class="mut">Nei Maldaner é o criador do ARCKHÉ AI e a voz dos vídeos. O avatar é a versão dele em vídeo, feita no HeyGen (um gerador de vídeo com rosto e voz). Seis dos oito usam. Você pode trocar pelo seu rosto e pela sua voz.</p>
 </div></div></section>
 
 <!-- ========== PARA QUEM ========== -->
@@ -444,7 +445,7 @@
 
 <!-- ========== COMO FUNCIONA ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="assets/banner-grade.jpg" alt="O roteiro, os reels virais, os explicativos, os radares diários, o clima ao vivo e as revisões" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="assets/../capa/capa.png" alt="O roteiro, os reels virais, os explicativos, os radares diários, o clima ao vivo e as revisões" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">Como funciona</p>
   <h2>Todo vídeo passa por 8 fases</h2>
@@ -469,7 +470,7 @@
     </article>
     <article class="passo">
       <header><span class="n">4</span><h3>O avatar</h3></header>
-      <div class="quem"><span class="tag">Você</span><p>Aprova o avatar quando o sistema pede. No INEMA, quem pede pelo bot do Telegram (um robô de conversa que dispara a produção) já aprova no próprio pedido.</p></div>
+      <div class="quem"><span class="tag">Você</span><p>Aprova o avatar quando o sistema pede. No ARCKHÉ AI, quem pede pelo bot do Telegram (um robô de conversa que dispara a produção) já aprova no próprio pedido.</p></div>
       <div class="quem"><span class="tag vigia">O programa</span><p>Manda a fala ao estúdio do HeyGen, que grava o avatar. No rtexjp, a voz é gerada no próprio computador.</p></div>
       <p class="porque"><span>Por quê</span>É a única fase que gasta crédito. Por isso ela vem depois das conferências.</p>
     </article>
@@ -828,11 +829,11 @@
   <hr class="risco">
   <p class="kicker">Os dois bots</p>
   <h2>Quem recebe o pedido e quem dá o aviso</h2>
-  <p class="sub">No INEMA, o pedido de vídeo pode nascer numa conversa no Telegram. Dois bots fazem esse papel: o inemaccbot recebe o pedido e toca as fases; o v3 é onde chegam os vídeos prontos e os avisos. Você não precisa de nenhum dos dois para usar o mapa: eles mostram como a produção anda sozinha.</p>
+  <p class="sub">No ARCKHÉ AI, o pedido de vídeo pode nascer numa conversa no Telegram. Dois bots fazem esse papel: o arckheccbot recebe o pedido e toca as fases; o v3 é onde chegam os vídeos prontos e os avisos. Você não precisa de nenhum dos dois para usar o mapa: eles mostram como a produção anda sozinha.</p>
   <div class="fdiags">
     <div class="fdiag">
-      <h3 class="fluxo-t">inemaccbot: o pedido vira vídeo</h3>
-<svg xmlns="http://www.w3.org/2000/svg" class="fluxo-svg" viewBox="0 0 420 1012" role="img" aria-labelledby="t-cc" font-family="Inter,system-ui,sans-serif"><title id="t-cc">Fluxo do inemaccbot, o bot que recebe os pedidos de vídeo</title><defs><marker id="ma-cc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a97a8"/></marker><marker id="mb-cc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c96a55"/></marker><marker id="mc-cc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#23775a"/></marker></defs>
+      <h3 class="fluxo-t">arckheccbot: o pedido vira vídeo</h3>
+<svg xmlns="http://www.w3.org/2000/svg" class="fluxo-svg" viewBox="0 0 420 1012" role="img" aria-labelledby="t-cc" font-family="Inter,system-ui,sans-serif"><title id="t-cc">Fluxo do arckheccbot, o bot que recebe os pedidos de vídeo</title><defs><marker id="ma-cc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a97a8"/></marker><marker id="mb-cc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c96a55"/></marker><marker id="mc-cc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#23775a"/></marker></defs>
 <rect x="1" y="1" width="418" height="1010" rx="14" fill="#ffffff" stroke="#dfe3ea"/>
 <rect x="60.0" y="20.0" width="300" height="60.4" rx="9" fill="#24578f"/>
 <text x="210.0" y="45.9" text-anchor="middle" fill="#fff" fill-opacity="1" font-size="15" font-weight="700">Pedido no Telegram</text>
@@ -1008,7 +1009,7 @@
       <ul class="lista">
         <li><div><strong>Instalar os oito de uma vez.</strong><span>Cada sistema tem o seu repositório. Comece por um.</span></div></li>
         <li><div><strong>Publicar sem você.</strong><span>Só os automáticos publicam sozinhos, porque você ligou o relógio deles.</span></div></li>
-        <li><div><strong>Ser a única forma certa.</strong><span>É o jeito que o INEMA usa hoje. Adapte ao seu canal.</span></div></li>
+        <li><div><strong>Ser a única forma certa.</strong><span>É o jeito que o ARCKHÉ AI usa hoje. Adapte ao seu canal.</span></div></li>
       </ul>
     </div>
   </div>
@@ -1029,13 +1030,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/rtexd (o README, o SKILL.md e a pasta references). Depois me pergunte que vídeo eu quero fazer, o que eu tenho na mão (ideia, opinião, link, projeto, vídeo de referência) e se quero um vídeo por vez ou todo dia. Me diga, em linguagem simples, qual dos oito sistemas do mapa serve, quais etapas ele tem e quais conferências o vídeo vai atravessar. Se eu quiser só a fala, escreva agora seguindo o SKILL.md do rtexd: a novidade, o problema concreto na minha vida e a saída prática, separando opinião de fato. Não instale nem mude nada no meu computador antes do meu sim.</pre>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/arckhe-rtexd (o README, o SKILL.md e a pasta references). Depois me pergunte que vídeo eu quero fazer, o que eu tenho na mão (ideia, opinião, link, projeto, vídeo de referência) e se quero um vídeo por vez ou todo dia. Me diga, em linguagem simples, qual dos oito sistemas do mapa serve, quais etapas ele tem e quais conferências o vídeo vai atravessar. Se eu quiser só a fala, escreva agora seguindo o SKILL.md do rtexd: a novidade, o problema concreto na minha vida e a saída prática, separando opinião de fato. Não instale nem mude nada no meu computador antes do meu sim.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Os fluxos animados acima são a explicação inteira. Assista cada um até o fim e veja a tabela das conferências.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. O rtexd é uma pasta com as regras da fala, guardada no GitHub (o repositório): <a href="https://github.com/inematds/rtexd" target="_blank" rel="noopener">github.com/inematds/rtexd</a>. Cada sistema do mapa tem o seu repositório, citado no README, a página técnica do projeto.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os passos com comandos de cada sistema e onde cada conferência roda estão no <a href="https://github.com/inematds/rtexd#readme" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. O rtexd é uma pasta com as regras da fala, guardada no GitHub (o repositório): <a href="https://github.com/linnoff88-dev/arckhe-rtexd" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-rtexd</a>. Cada sistema do mapa tem o seu repositório, citado no README, a página técnica do projeto.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os passos com comandos de cada sistema e onde cada conferência roda estão no <a href="https://github.com/linnoff88-dev/arckhe-rtexd#readme" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -1074,14 +1075,14 @@
     <details><summary>O rtexd faz o vídeo?</summary><p>Não. Ele escreve a fala. O vídeo sai do explicavideos, ou de um reel quando o formato pedido for esse.</p></details>
     <details><summary>Qual a diferença entre r7ex e rtex?</summary><p>O r7ex é mais curto e emocional, em 7 etapas de gatilho, para uma tese. O rtex ensina um método em peças e termina pedindo a sua opinião.</p></details>
     <details><summary>Posso usar a minha voz e o meu rosto?</summary><p>Sim. Os sistemas vêm com o Nei, mas o avatar e a voz se trocam na configuração de cada um, explicada no README (a página técnica) do sistema. No rtexjp, o personagem desenhado também.</p></details>
-    <details><summary>Preciso do bot do Telegram?</summary><p>Não. No INEMA, alguns sistemas também recebem pedidos por um bot do Telegram, mas tudo funciona pedindo à sua IA no computador.</p></details>
+    <details><summary>Preciso do bot do Telegram?</summary><p>Não. No ARCKHÉ AI, alguns sistemas também recebem pedidos por um bot do Telegram, mas tudo funciona pedindo à sua IA no computador.</p></details>
   </div>
 </div></div></section>
 
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E você: qual vídeo está parado esperando o formato certo?</h2>
-  <p>Venha contar e ver outros kits grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Venha contar e ver outros kits grátis no <a href="https://linnoff88-dev.github.io/arckhe-rtexd" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-rtexd</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 
@@ -1089,9 +1090,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Mapa dos vídeos INEMA · rtexd</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/rtexd" target="_blank" rel="noopener">GitHub</a>
+    <span>Mapa dos vídeos ARCKHÉ AI · rtexd</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-rtexd" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-rtexd" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

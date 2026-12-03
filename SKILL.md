@@ -15,7 +15,7 @@ Leia [references/estilo-nei.md](references/estilo-nei.md) ao escrever. Ali estã
 - Explique por que parece atraente e faça a virada para o problema real. No exemplo do Nei: parece incrível, porém tem uma armadilha. Em outro tema, não invente uma armadilha só para repetir o exemplo.
 - Ligue a causa à consequência na vida da pessoa: se depende da conexão, sem internet você não abre; se usa o modelo, esses pedidos consomem sua cota. Escolha os pontos que sustentam a mensagem.
 - Mostre uma saída que a pessoa consiga compreender e um próximo passo concreto. Diferencie guardar o código de conseguir rodar sem internet: integrações externas podem continuar dependentes.
-- Termine com a posição ou a pergunta que decorre da explicação. Preserve o fecho aprovado pelo Nei. Quando houver um kit realmente disponível, pode indicar que está grátis no inema ponto club. Nunca invente kit, método ou promessa de entrega.
+- Termine com a posição ou a pergunta que decorre da explicação. Preserve o fecho aprovado pelo Nei. Quando houver um kit realmente disponível, pode indicar que está grátis no arckhe ponto club. Nunca invente kit, método ou promessa de entrega.
 
 Essa sequência é uma orientação de raciocínio, não uma quantidade obrigatória de cenas. Não transforme a fala em lista de limitações, nomes de testes, metáforas numeradas ou relatório técnico. Não force sete etapas ou N peças para caber em outro formato.
 

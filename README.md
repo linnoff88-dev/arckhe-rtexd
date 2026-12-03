@@ -1,6 +1,6 @@
 # rtexd — roteiro direto de reel no jeito do Nei
 
-[![Mapa dos vídeos INEMA](guia/assets/banner.jpg)](https://inematds.github.io/rtexd/guia/)
+[![Mapa dos vídeos ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtexd/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,11 +14,11 @@ O rtexd é uma skill de **roteiro**, não um motor de vídeo. Ele recebe um tema
 
 Nasceu em 29/11/2026, de uma crítica do Nei: um roteiro sobre os apps do Claude virou lista técnica. A crítica, a fala original e o texto aprovado estão em [references/estilo-nei.md](references/estilo-nei.md). As regras estão em [SKILL.md](SKILL.md).
 
-Este repositório também guarda o **mapa dos sistemas de vídeo do INEMA**: o que cada um faz, as etapas e onde entram as revisões (abaixo).
+Este repositório também guarda o **mapa dos sistemas de vídeo do ARCKHÉ AI**: o que cada um faz, as etapas e onde entram as revisões (abaixo).
 
 ## 📖 Guia de uso
 
-Guia completo (o mapa dos 8 sistemas, com o fluxo animado de cada um e as conferências): **https://inematds.github.io/rtexd/guia/**
+Guia completo (o mapa dos 8 sistemas, com o fluxo animado de cada um e as conferências): **https://linnoff88-dev.github.io/arckhe-rtexd/guia/**
 
 🎬 Vídeo: entra no guia quando o explicativo for publicado.
 
@@ -26,22 +26,22 @@ Guia completo (o mapa dos 8 sistemas, com o fluxo animado de cada um e as confer
 
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
-> Leia o repositório https://github.com/inematds/rtexd (o README, o SKILL.md e a pasta references). Depois me pergunte que vídeo eu quero fazer, o que eu tenho na mão (ideia, opinião, link, projeto, vídeo de referência) e se quero um vídeo por vez ou todo dia. Me diga, em linguagem simples, qual dos oito sistemas do mapa serve, quais etapas ele tem e quais conferências o vídeo vai atravessar. Se eu quiser só a fala, escreva agora seguindo o SKILL.md do rtexd: a novidade, o problema concreto na minha vida e a saída prática, separando opinião de fato. Não instale nem mude nada no meu computador antes do meu sim.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-rtexd (o README, o SKILL.md e a pasta references). Depois me pergunte que vídeo eu quero fazer, o que eu tenho na mão (ideia, opinião, link, projeto, vídeo de referência) e se quero um vídeo por vez ou todo dia. Me diga, em linguagem simples, qual dos oito sistemas do mapa serve, quais etapas ele tem e quais conferências o vídeo vai atravessar. Se eu quiser só a fala, escreva agora seguindo o SKILL.md do rtexd: a novidade, o problema concreto na minha vida e a saída prática, separando opinião de fato. Não instale nem mude nada no meu computador antes do meu sim.
 
-Onde baixar: não há instalador. O repositório é https://github.com/inematds/rtexd.
+Onde baixar: não há instalador. O repositório é https://github.com/linnoff88-dev/arckhe-rtexd.
 
 ---
 
 ## Instalação técnica
 
 - Pré-requisito: Claude Code ou Codex. O rtexd é só texto (`SKILL.md` + `references/`), sem dependências.
-- Instalar como skill no Claude Code: `git clone https://github.com/inematds/rtexd ~/projetos/rtexd && ln -s ~/projetos/rtexd ~/.claude/skills/rtexd`.
+- Instalar como skill no Claude Code: `git clone https://github.com/linnoff88-dev/arckhe-rtexd ~/projetos/rtexd && ln -s ~/projetos/rtexd ~/.claude/skills/rtexd`.
 - Usar: `/rtexd <tema>`.
 - Teste: não há suíte; a conferência é a revisão de clareza e a factual descritas no `SKILL.md`.
 
 ## Onde fica e como é carregado
 
-- Projeto: `~/projetos/rtexd` (repo `inematds/rtexd`). A pasta inteira é a skill (`SKILL.md` na raiz).
+- Projeto: `~/projetos/rtexd` (repo `linnoff88-dev/rtexd`). A pasta inteira é a skill (`SKILL.md` na raiz).
 - Claude Code: `~/.claude/skills/rtexd` → link para esta pasta.
 - Bot v3: `~/projetos/openpcbotv3/skills/rtexd` → link para esta pasta. O catálogo aceita links desde o v3 3.44.25. Uma mudança aqui só aparece no bot depois que o serviço reiniciar.
 
@@ -61,14 +61,14 @@ Onde baixar: não há instalador. O repositório é https://github.com/inematds/
 
 ---
 
-# Mapa dos sistemas de vídeo do INEMA
+# Mapa dos sistemas de vídeo do ARCKHÉ AI
 
 ## Os oito, lado a lado
 
 | Sistema | O que é | Entrada | Saída | Avatar | Quem dispara |
 |---|---|---|---|---|---|
 | **rtexd** | Só o roteiro: novidade → problema → saída | Tema ou opinião | Texto da fala | Nenhum (o vídeo sai de outro motor) | Nei |
-| **r7ex** | Reel viral em 7 etapas de gatilho, acabamento de telejornal | Tese forte | 9:16, 40–50 s | Nei real (HeyGen) | Nei (sessão ou `/r7ex` no inemaccbot) |
+| **r7ex** | Reel viral em 7 etapas de gatilho, acabamento de telejornal | Tese forte | 9:16, 40–50 s | Nei real (HeyGen) | Nei (sessão ou `/r7ex` no arckheccbot) |
 | **rtex** | Reel de "N peças": gancho, prova, problema, os passos do método, ressalva, máxima, pergunta de opinião | Tema com método | 9:16, 60–90 s | Nei real (HeyGen) | Nei (sessão ou `/rtex`) |
 | **rtexjp** | O esqueleto do rtex, ilustrado em azul-marinho, local e grátis | Tema → `roteiro.json` | 9:16 | Nei ilustrado + voz local | Nei (sessão ou `/rtexjp`) |
 | **refazvideo** | Refaz um vídeo de terceiro como explicativo seu, sem citar a fonte | Assunto + URL da referência | Explicativo com as telas da referência | Nei real (HeyGen) | Nei (sessão) |
@@ -76,7 +76,7 @@ Onde baixar: não há instalador. O repositório é https://github.com/inematds/
 | **radar-viral** | 5 radares de nicho (finanças, saúde, direito, contabilidade, futebol): o que os maiores canais disseram, com fonte | Vídeos dos canais do nicho | 1 vídeo 9:16 por dia por nicho; 16:9 longo no fim de semana | Nei real (HeyGen); se falhar, foto + voz local | Timer, sozinho |
 | **eventosextremos** | Alerta de clima em "sala de crise": mapa 3D com dados reais e fonte na tela | INMET, satélite, Open-Meteo, vídeos do dia | 9:16 curto (lives10 + Instagram/TikTok) | Nei real (HeyGen); se falhar, versão só mapa | Timer, 6 rodadas por dia |
 
-Repositórios: [r7ex](https://github.com/inematds/r7ex) · [rtex](https://github.com/inematds/rtex) · [rtexjp](https://github.com/inematds/rtexjp) · [refazvideo](https://github.com/inematds/refazvideo) · [explicavideos](https://github.com/inematds/explicavideos) · radar-viral = [finviral](https://github.com/inematds/finviral), [saudeviral](https://github.com/inematds/saudeviral), [advviral](https://github.com/inematds/advviral), [contaviral](https://github.com/inematds/contaviral), [futviral](https://github.com/inematds/futviral) (o orquestrador `radar-viral` é local) · [eventosextremospub](https://github.com/inematds/eventosextremospub).
+Repositórios: [r7ex](https://github.com/linnoff88-dev/r7ex) · [rtex](https://github.com/linnoff88-dev/rtex) · [rtexjp](https://github.com/linnoff88-dev/rtexjp) · [refazvideo](https://github.com/linnoff88-dev/refazvideo) · [explicavideos](https://github.com/linnoff88-dev/explicavideos) · radar-viral = [finviral](https://github.com/linnoff88-dev/finviral), [saudeviral](https://github.com/linnoff88-dev/saudeviral), [advviral](https://github.com/linnoff88-dev/advviral), [contaviral](https://github.com/linnoff88-dev/contaviral), [futviral](https://github.com/linnoff88-dev/futviral) (o orquestrador `radar-viral` é local) · [eventosextremospub](https://github.com/linnoff88-dev/eventosextremospub).
 
 ## O fluxo comum: 8 fases
 
@@ -94,7 +94,7 @@ flowchart TD
   Q -- "Não" --> R["Registra a falha<br/>corrige e monta de novo"]
   R -.-> M
   R -- "passou do limite" --> L["Para e avisa no Telegram (v3)<br/>(--retomar)"]
-  Q -- "Sim" --> P["8. Fila do canal e redes<br/>YouTube, INEMA.FREE, Instagram/TikTok"]
+  Q -- "Sim" --> P["8. Fila do canal e redes<br/>YouTube, ARCKHÉ AI.FREE, Instagram/TikTok"]
   P --> H["Histórico e notas<br/>revisor-nota, FALHAS, lições"]
 ```
 
@@ -113,11 +113,11 @@ flowchart TD
 | 7 | QA viral (explicavideos, `bot/entrega.sh`) | da 3ª em diante, nota ≥ 6 publica | publica e manda 🔵 ao v3 |
 | 8 | Fila do canal (`fila/fila.py`, `MAX_TENTATIVAS = 2`) | 2 | item em `erro` |
 
-No inemaccbot cada fase tem `max_tentativas: 1`: o bot não repete fases inteiras, as tentativas ficam dentro das etapas acima. `parado` só sai com `producao.py --retomar <pasta>`.
+No arckheccbot cada fase tem `max_tentativas: 1`: o bot não repete fases inteiras, as tentativas ficam dentro das etapas acima. `parado` só sai com `producao.py --retomar <pasta>`.
 
 ## Os dois bots
 
-**inemaccbot** (`~/projetos/inemaccbot`): recebe `/r7ex`, `/rtex`, `/rtexjp`, `/explicavideo` e toca as fases do `flow.json` de cada repo.
+**arckheccbot** (`~/projetos/arckheccbot`): recebe `/r7ex`, `/rtex`, `/rtexjp`, `/explicavideo` e toca as fases do `flow.json` de cada repo.
 
 ```mermaid
 flowchart TD
