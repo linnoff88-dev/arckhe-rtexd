@@ -1,6 +1,6 @@
 # rtexd: direct reel scripting, Nei's way
 
-[![Map of ARCKHÉ AI videos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtexd/guia/en/)
+[![Map of ARCKHÉ AI videos](https://linnoff88-dev.github.io/arckhe-rtexd/guia/)](https://linnoff88-dev.github.io/arckhe-rtexd/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -76,7 +76,7 @@ Where to download: there is no installer. The repository is https://github.com/l
 | **radar-viral** | 5 niche radars (finance, health, law, accounting, soccer): what the biggest channels said, with source | Videos from the niche's channels | 1 9:16 video per day per niche; long 16:9 on the weekend | Real Nei (HeyGen); if it fails, photo + local voice | Timer, on its own |
 | **eventosextremos** | Weather alert in "situation room" style: 3D map with real data and the source on screen | INMET, satellite, Open-Meteo, videos of the day | Short 9:16 (lives10 + Instagram/TikTok) | Real Nei (HeyGen); if it fails, map-only version | Timer, 6 rounds per day |
 
-Repositories: [r7ex](https://github.com/linnoff88-dev/r7ex) · [rtex](https://github.com/linnoff88-dev/rtex) · [rtexjp](https://github.com/linnoff88-dev/rtexjp) · [refazvideo](https://github.com/linnoff88-dev/refazvideo) · [explicavideos](https://github.com/linnoff88-dev/explicavideos) · radar-viral = [finviral](https://github.com/linnoff88-dev/finviral), [saudeviral](https://github.com/linnoff88-dev/saudeviral), [advviral](https://github.com/linnoff88-dev/advviral), [contaviral](https://github.com/linnoff88-dev/contaviral), [futviral](https://github.com/linnoff88-dev/futviral) (the `radar-viral` orchestrator is local) · [eventosextremospub](https://github.com/linnoff88-dev/eventosextremospub).
+Repositories: [r7ex](https://github.com/linnoff88-dev/arckhe-r7ex) · [rtex](https://github.com/linnoff88-dev/arckhe-rtex) · [rtexjp](https://github.com/linnoff88-dev/arckhe-rtexjp) · [refazvideo](https://github.com/linnoff88-dev/arckhe-refazvideo) · [explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos) · radar-viral = [finviral](https://github.com/linnoff88-dev/arckhe-finviral), [saudeviral](https://github.com/linnoff88-dev/arckhe-saudeviral), [advviral](https://github.com/linnoff88-dev/arckhe-advviral), [contaviral](https://github.com/linnoff88-dev/arckhe-contaviral), [futviral](https://github.com/linnoff88-dev/arckhe-futviral) (the `radar-viral` orchestrator is local) · [eventosextremospub](https://github.com/linnoff88-dev/arckhe-eventosextremospub).
 
 ## The common flow: 8 phases
 
